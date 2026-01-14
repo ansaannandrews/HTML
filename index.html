@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>CATPHOTOAPP</title>
+    </head>
+    <body>
+     <h1>Hello World</h1>
+     <h2>Cat</h2>
+     <main>
+        <h3>cat lovers spot</h3>
+        <!--...-->
+        <p>Click here to view <a href="#" target="_blank">CatPhotos</a></p>
+        <a href="https://www.google.com/search?sca_esv=b9266a0addfdcf78&rlz=1C1GCEA_enIN1074IN1074&sxsrf=ANbL-n4sVwuyHRx-r8wXXBTIPQCYiCN86Q:1768399976621&udm=2&fbs=ADc_l-aN0CWEZBOHjofHoaMMDiKpaEWjvZ2Py1XXV8d8KvlI3p-ML-906rRL_m6h4jR-tdCeKIwp94h-QiJ4lJfObsqUPixp6KuAej6LdEw-ul8fud3FiyoYcNHDn3HZ8mQ6T-dc_Lv6-T38CdKIhgCFQIFG3Sd8RVa2ih8rL2A346DUQsN8XO8u9sh0GVwvIJHCVuaguYnuhB4zO9zl8NAUfw98CD1hhA&q=cat+images&sa=X&sqi=2&ved=2ahUKEwjpm7Wjm4uSAxXE2DgGHc-JLEsQtKgLegQIExAB&biw=516&bih=731&dpr=1.25&aic=0#sv=CAMSVhoyKhBlLUFPVy1zdnktaEdYSGpNMg5BT1ctc3Z5LWhHWEhqTToOMkY2dFNiNzhZdGVvUE0gBCocCgZtb3NhaWMSEGUtQU9XLXN2eS1oR1hIak0YADABGAcg1r37jwwwAjoASgoIAhACGAIgAigC"><img src="https://plus.unsplash.com/premium_photo-1667030474693-6d0632f97029?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="A cute cat facing towards us"></a>
+        <div class="lists">
+        <p>Things cat <strong>love</strong></p>
+        <ul>
+            <li>playball</li>
+            <li>fish</li>
+        </ul>
+        <img src="fishcat.jpg" alt="photo of fish and a cat">
+        <p>Things cat <em>hate</em></p>
+        <ol>
+            <li>ujala water</li>
+            <li>other cats</li>
+        </ol>
+        </div>
+        <form action="/submit-cat-photo">
+            <label for="indoor"><input id="indoor" type="radio" name="indoor-outdoor" checked> Indoor</label><br>
+            <label for="outdoor"><input id="outdoor" type="radio" name="indoor-outdoor"> Outdoor</label><br>
+
+            <label for="loving"><input id="loving" type="checkbox" name="personality" checked> Loving </label><br>
+            <label for="lazy"><input id="lazy" type="checkbox" name="personality"> Lazy </label><br>
+            <label for="energetic"><input id="energetic" type="checkbox" name="personality"> Energetic </label><br>
+            <input type="text" placeholder="cat photo URL" REQUIRED>
+            <button TYPE="submit">SUBMIT</button>
+        </form>
+     </main>
+     <footer>
+        <p><small>NO COPYRIGHT</small></p>
+     </footer>
+    </body>
+</html>
